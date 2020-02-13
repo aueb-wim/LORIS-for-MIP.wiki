@@ -82,7 +82,7 @@ make
 4. Create database schema and config.xml
 
 [[https://github.com/aueb-wim/LORIS-for-MIP/blob/master/docs/pics/installdb_page.png]]
-![](docs/pics/loris_config1.png)
+[[https://github.com/aueb-wim/LORIS-for-MIP/blob/master/docs/pics/loris_config1.png]]
 
 
 5. Install Imaging pipeline
@@ -134,7 +134,7 @@ sudo mkdir /data/incoming
 bash ./imaging_install.sh
 ```
 
-![](docs/pics/minc_tool_installation.png)
+[https://github.com/aueb-wim/LORIS-for-MIP/blob/master/docs/pics/minc_tool_installation.png]]
 
 Edit .bashrc and append
 
@@ -154,11 +154,11 @@ UPDATE `LORIS`.`LorisMenu` SET `Visible`='false' WHERE `ID`='32';
 UPDATE `LORIS`.`LorisMenu` SET `Visible`='false' WHERE `ID`='34';
 
 
-![](docs/pics/admin_menu.png)
+[[https://github.com/aueb-wim/LORIS-for-MIP/blob/master/docs/pics/admin_menu.png]]
 
-![](docs/pics/admin_menu_neo.png)
+[[https://github.com/aueb-wim/LORIS-for-MIP/blob/master/docs/pics/admin_menu_neo.png]]
 
-![](docs/pics/bar.png)
+[[https://github.com/aueb-wim/LORIS-for-MIP/blob/master/docs/pics/bar.png]]
 
 6. Quality control
 

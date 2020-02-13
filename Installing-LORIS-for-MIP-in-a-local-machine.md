@@ -81,7 +81,7 @@ make
 
 4. Create database schema and config.xml
 
-[[https://github.com/aueb-wim/LORIS-for-MIP/tree/master/docs/pics/installdb_page.png]]
+[[https://github.com/aueb-wim/LORIS-for-MIP/tree/master/docs/pics/installdb_page.png|alt=installdb]]
 ![](docs/pics/loris_config1.png)
 
 
